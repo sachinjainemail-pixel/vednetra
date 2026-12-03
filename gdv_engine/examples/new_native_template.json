@@ -1,0 +1,14 @@
+{
+  "name": "New native",
+  "gender": "male or female",
+  "date": "1990-01-15",
+  "time": "10:30",
+  "tz": 5.5,
+  "lat": 28.6139,
+  "lon": 77.209,
+  "place": "New Delhi",
+  "topic": "career",
+  "mode": "all",
+  "options": ["Yes", "No"],
+  "_help": "Copy this file, fill the birth data and the question. topic is one of marriage, children, career, education, property, vehicle, wealth, foreign, siblings, father, mother, spirituality, health, litigation, marital_discord, loss, longevity. mode is topic, life, present or all. asOf YYYY-MM-DD fixes the as of date, else today. fromISO and toISO limit the search. options may be Yes and No, or a list of objects with label, from and to dates. ayanamsa is raman by default, lahiri on request."
+}

@@ -27975,7 +27975,9 @@
     vargaDignity: vargaDignity, neechabhanga: neechabhanga, neechabhangaReport: neechabhangaReport,
     scanYogas: scanYogas, planetsAspectingPlanet: planetsAspectingPlanet,
     aspectNameToHouse: aspectNameToHouse, isD9Vargottama: isD9Vargottama,
-    vargaSign: vargaSign, vargaDivisions: vargaDivisions
+    vargaSign: vargaSign, vargaDivisions: vargaDivisions,
+    // Gulika and Mandi (atEnd) by the eight part method, and sunrise or sunset, used by the GDV engine
+    standingGulika: standingGulika, sunTimesForDate: sunTimesForDate
   };
   if (typeof window !== "undefined") window.VedicCore = coreApi;
   if (typeof globalThis !== "undefined") globalThis.VedicCore = coreApi;

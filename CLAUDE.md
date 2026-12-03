@@ -103,6 +103,21 @@ new native in a copy of an example file. It needs no install. Charts come from t
 repository, through goat_engine/tools/vednetra_loader.js. Its weights and topic presets are in goat_engine/data,
 and the owner can change them there. Do not change the GOAT weights to fit a backtest without the owner's go-ahead.
 
+## GDV ENGINE
+
+The trigger for the GDV ENGINE is the word GDV as a whole word, in any letter case. It means gdv_engine in this
+repository, the predictive engine built on the books of Gayatri Devi Vasudev. A message without the word GDV is
+never run by the GDV ENGINE and follows the SUJ rules above, as before. It is separate from SUJ, SARVA and GOAT,
+and a request that names GDV is not handled by the SUJ rules. Read gdv_engine/README.md and gdv_engine/METHOD.md
+first. Run it with node gdv_engine/tools/gdv.js --file <native>.json, copying
+gdv_engine/examples/new_native_template.json for a new native, with --mode topic, life, present or all. The order
+is promise, then Vimshottari Dasa, then transit, with PAST, NOW or FUTURE against the system date. It uses Raman
+ayanamsa by default. Longevity is a broad band only, the engine never times death. Weights are in
+gdv_engine/data/weights.json and rules with book citations in gdv_engine/data/rules.json. Run
+node gdv_engine/tests/gdv_selftest.js and node gdv_engine/tools/backtest.js after any change, rerun
+node gdv_engine/tools/calibrate.js after a change to the promise weights, and update gdv_engine/STATUS.md. Do not
+tune the GDV weights to fit a backtest without the owner's go ahead.
+
 ## What the engine needs from the owner for a reading
 
 Native name, gender, date of birth, time of birth, place of birth (the latitude, longitude and time zone can be

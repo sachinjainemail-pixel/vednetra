@@ -1,0 +1,17 @@
+{
+  "_note": "Cases with a dated event taken from the author's own books. Used by tools/backtest.js to check the engine without tuning. book gives the Dasa and Bhukti the author states for the event. dataNote marks cases where the birth data and the stated Dasa balance disagree.",
+  "cases": [
+    { "id": "CL.M1", "source": "Clues to Interpreting Charts, Marriage, Chart 1", "gender": "female", "date": "1965-04-26", "time": "05:05", "tz": 5.5, "lat": 10.9333, "lon": 79.7667, "topic": "marriage", "event": "1987-11-01", "book": ["Jupiter", "Mercury"] },
+    { "id": "CL.M2", "source": "Clues to Interpreting Charts, Marriage, Chart 2", "gender": "female", "date": "1960-09-01", "time": "18:30", "tz": 5.5, "lat": 22.5833, "lon": 88.35, "topic": "marriage", "event": "1988-06-15", "eventPrecision": "year", "book": ["Rahu", "Rahu"], "dataNote": "the Lagna falls 0.2 degree into Pisces with Raman ayanamsa while the author reads Aquarius with Rahu in the 7th, a birth time at the cusp" },
+    { "id": "CL.M3", "source": "Clues to Interpreting Charts, Marriage, Chart 3, balance Venus 2y 4m 7d", "gender": "male", "date": "1945-09-25", "time": "07:23", "tz": 5.5, "lat": 13.0833, "lon": 80.3, "topic": "marriage", "event": "1968-01-18", "book": ["Mars", "Ketu"] },
+    { "id": "CL.M4", "source": "Clues to Interpreting Charts, Marriage, Chart 4, balance Mercury 13y 7m 6d", "gender": "female", "date": "1950-11-20", "time": "08:00", "tz": 5.5, "lat": 18.8333, "lon": 72.9, "topic": "marriage", "event": "1972-09-15", "book": ["Venus", "Venus"], "dataNote": "the printed time gives the Moon in Uttara Bhadrapada, a Saturn star, while the stated balance is of Mercury Dasa, so the printed data cannot reproduce the book Dasa" },
+    { "id": "AIH.F1", "source": "Art of Interpreting Horoscopes, female chart on marriage", "gender": "female", "date": "1954-06-22", "time": "09:20", "tz": 5.5, "lat": 28.6667, "lon": 77.2167, "topic": "marriage", "event": "1980-01-28", "book": ["Saturn", "Mercury"] },
+    { "id": "AIH.C1", "source": "Art of Interpreting Horoscopes, Timing Marriage from Navamsa Clues, Chart 1, balance Venus 12y 1m 15d", "gender": "male", "date": "1944-08-20", "time": "07:11", "tz": 5.5, "lat": 18.9833, "lon": 72.8333, "topic": "marriage", "event": "1968-03-15", "eventPrecision": "month", "book": ["Moon", "Saturn"] },
+    { "id": "AIH.C3", "source": "Art of Interpreting Horoscopes, Timing Marriage from Navamsa Clues, Chart 3, balance Rahu 5y 11m", "gender": "male", "date": "1976-04-24", "time": "11:15", "tz": 5.5, "lat": 13.0833, "lon": 80.3, "topic": "marriage", "event": "2001-03-15", "eventPrecision": "month", "book": ["Saturn", "Mercury"] }
+  ],
+  "badhaka": [
+    { "id": "AP.B1", "source": "Advanced Principles chapter 1, Chart 1", "date": "1935-05-15", "time": "01:40", "tz": 5.5, "lat": 12.3, "lon": 76.6167, "lagnaSign": "Aquarius", "fromLagna": [], "fromMoon": [] },
+    { "id": "AP.B2", "source": "Advanced Principles chapter 1, Chart 2", "date": "1960-09-09", "time": "19:15", "tz": 5.5, "lat": 18.9333, "lon": 72.85, "lagnaSign": "Pisces", "fromLagna": ["Mercury"] },
+    { "id": "AP.B3", "source": "Advanced Principles chapter 1, Chart 3, Savarkar, LMT", "date": "1883-05-28", "time": "21:25", "tz": 4.9256, "lat": 18.3833, "lon": 73.8833, "lagnaSign": "Sagittarius", "fromLagna": ["Mercury"], "subset": true, "note": "the author works only through Kharesha here and does not state Mandi, so the engine may add a planet through Mandi" }
+  ]
+}

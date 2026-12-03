@@ -1,0 +1,20 @@
+{
+  "name": "AIH Navamsa Clues Chart 3",
+  "gender": "male",
+  "date": "1976-04-24",
+  "time": "11:15",
+  "tz": 5.5,
+  "lat": 13.0833,
+  "lon": 80.3,
+  "place": "Chennai, from The Art of Interpreting Horoscopes",
+  "topic": "marriage",
+  "mode": "topic",
+  "asOf": "2026-12-03",
+  "options": [
+    { "label": "A 1998 to 1999", "from": "1998-01-01", "to": "1999-12-31" },
+    { "label": "B 2000 to 2001", "from": "2000-01-01", "to": "2001-12-31" },
+    { "label": "C 2002 to 2003", "from": "2002-01-01", "to": "2003-12-31" },
+    { "label": "D 2004 to 2005", "from": "2004-01-01", "to": "2005-12-31" }
+  ],
+  "known": "married March 2001 in Saturn Dasa Mercury Bhukti"
+}
